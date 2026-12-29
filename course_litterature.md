@@ -1,4 +1,5 @@
-Books and papers explicitly shown or cited in the course
+Books and papers explicitly shown or cited in the course:
+
 [1] James, G., Witten, D., Hastie, T., Tibshirani, R., & Taylor, J. (2023). An Introduction to Statistical Learning with Applications in Python. Springer. L00 p. 9. Start with §§2.2 and 5.1 for test error and validation, Chapter 4 for logistic regression including the multiclass case, and Chapter 10 for CNNs, fitting and regularization. The Python edition is available through the authors’ site.
 
 [2] Chollet, F. (2017). Deep Learning with Python. Manning. L00 p. 9 and L13 pp. 3–4. The cover shown matches the original edition. Use §§3.5, 4.2–4.5 and 5.1–5.4 for multiclass classification, validation, overfitting, small image datasets, augmentation, pretrained networks and visualization. Chapter numbering changes across editions. Use the year and edition of the copy you actually consult.
